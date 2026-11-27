@@ -1,0 +1,38 @@
+{
+    "name": "ragdoll extreme realistic",
+    "description": "🩸 Sandbox de física de ragdoll hiper-realista onde cada soco, tiro e explosão faz com que os manequins tropeçem, cambaleiem e caiam de maneiras diferentes!\n\n🎯 Física de ragdoll real: cada parte do corpo reage por conta própria\n🦴 Atire em uma perna e eles ficam mancando, quebre-a e eles rastejam\n✋ Pegue manequins, balance-os e jogue-os\n🔫 Use armas, Pistola, AK-47, Faca, Martelo, Machado e mais\n🎡 Máquinas: Carros, Serras e Trampolins\n🩹 Jogue como médico: faça radiografias de ossos quebrados, cure e reanime manequins\n🚗 Adicione um carro e ataque o manequim\n🎮 Suporta PC, celular, tablet e console!\n\nMaturidade: Leve. Sem Sangue (Sangue oculto), Medo (Ocasional/Leve), Violência (Recorrente/Leve)",
+    "dependencies": {
+        "device": "*",
+        "arcade-character-animations": "github:microsoft/arcade-character-animations#v0.1.0",
+        "sprite-scaling": "*",
+        "controller": "*",
+        "color-coded-tilemap": "*",
+        "arcade-sprite-util": "github:jwunderl/arcade-sprite-util#v0.6.0",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.1.0",
+        "pxt-raycasting": "github:aqeeaqee/pxt-raycasting#v0.3.18",
+        "pxt-status-bar": "github:jwunderl/pxt-status-bar#v0.4.2",
+        "settings-blocks": "github:microsoft/pxt-settings-blocks#v1.0.0",
+        "arcade-fancy-text": "github:riknoll/arcade-fancy-text#v0.2.2",
+        "animation": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "main.py",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "4.1.32",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj"
+}
